@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Never commit real credentials, configs, or node links
+*.env
+*.key
+*.pem
+*.crt
+secrets/
+configs/
+vless-links*.txt
+subscription*.txt
